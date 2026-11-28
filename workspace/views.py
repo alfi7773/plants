@@ -14,7 +14,7 @@ class ListPlant(ListView):
         return Plant.objects.filter(user=self.request.user)
 
 class ProductCreateView(CreateView):
-    model = Plant
+    model = Plant   
     form_class = PlantForm
     template_name = 'workspace/create.html'
     success_url = reverse_lazy('work') 

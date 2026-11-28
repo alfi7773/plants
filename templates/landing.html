@@ -178,11 +178,11 @@
     <div class="display">
       {% for plant in plants|slice:'1:3' %}
       <a href="{% url 'detail_plant' plant.id %}">
-        <div class="display end">
+        <div class="display gap-100">
           <img src="{{ plant.image.url }}" alt="">
-          <div class="col-display end">
+          <div class="col-display">
             <h2>{{ plant.name }}</h2>
-            <p class="width end">{{ plant.short_description }}</p>
+            <p class="">{{ plant.short_description }}</p>
             <button><a class="white" href="">Find More</a></button>
           </div>
         </div>

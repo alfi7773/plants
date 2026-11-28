@@ -1,5 +1,7 @@
 from django.shortcuts import redirect, render, get_object_or_404
 from django.http import JsonResponse
+
+from plant.forms import BlogForum
 from .models import Plant
 from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, render
@@ -257,6 +259,7 @@ class DetailBlog(DetailView):
     
 class AllBlogs(ListView):
     model = Blog
+    form_class = BlogForum
     context_object_name = 'blogs'
     template_name = 'blogs.html'
     
