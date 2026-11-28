@@ -13,7 +13,7 @@ class AddressForm(forms.Form):
 
 
 class BlogForum(forms.Form):
-    comment = forms.CharField(widget=forms.TelInput(attrs={'class' : 'formas', 'placeholder' : 'comment'}))
+    comment = forms.CharField(widget=forms.TextInput(attrs={'class' : 'formas', 'placeholder' : 'comment'}))
 
     class Meta:
         model = Blog
